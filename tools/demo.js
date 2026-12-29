@@ -19,6 +19,9 @@
   link.style.color = "#14161a";
   bar.append(link);
   document.body.prepend(bar);
+  const css = document.createElement("style");
+  css.textContent = "#tableWrap{overflow-x:auto}.card,main>*{min-width:0;max-width:100%}.row,.tools,.chips{flex-wrap:wrap}";
+  document.head.append(css);
   if (!demo) return;
 
   function load(inputId, files) {
