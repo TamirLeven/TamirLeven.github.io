@@ -14,18 +14,30 @@
   a { color:var(--link); }
   .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin:10px 0; text-decoration:none; }
   .card:hover { border-color:var(--link); }
+  main { max-width:960px; }
+  h1 { font-size:clamp(2rem,6vw,3.4rem); line-height:1.1; margin:8px 0 14px; }
+  .tag { display:inline-block; background:#e5f100; color:#14161a; font-weight:700; font-size:.8rem; letter-spacing:.08em; padding:3px 10px; border-radius:4px; }
+  .lead { font-size:1.15rem; max-width:620px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+  .grid .card { margin:0; transition:transform .15s; }
+  .grid .card:hover { transform:translateY(-4px); }
+  .card img { width:100%; aspect-ratio:4/3; object-fit:cover; object-position:top; border-radius:6px; border:1px solid var(--line); }
+  .card span { font-weight:700; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Tamir Leventer</h1>
-  <p>Industrial Engineering &amp; Management graduate working with data and automation.</p>
+  <p class="tag">DATA · AUTOMATION · BI</p>
+  <h1>Stop fixing files by hand.</h1>
+  <p class="lead">I'm <strong>Tamir Leventer</strong>, an Industrial Engineering &amp; Management graduate. I build tools where you drop in a messy file and get an answer back.</p>
   <p><a href="https://github.com/TamirLeven">GitHub</a> · <a href="https://www.linkedin.com/in/tamir-leventer-04290a277/">LinkedIn</a> · <a href="mailto:tamirleventer3@gmail.com">Email</a></p>
 
-  <h2>Web tools (open and use)</h2>
-  <a class="card" href="tools/activity-order-fixer.html"><strong>Activity Order Fixer</strong><p>Sorts activity groups and keeps each group together.</p></a>
-  <a class="card" href="tools/f62-project-checker.html"><strong>F62 Project Checker</strong><p>Validates element and activity names (Hebrew interface).</p></a>
-  <a class="card" href="tools/mcs-link-namer.html"><strong>MCS Link Namer</strong><p>Names new links after a model update.</p></a>
+  <h2>Try my tools: one click, no install</h2>
+  <div class="grid">
+  <a class="card" href="tools/activity-order-fixer.html?demo"><img src="img/activity-order-fixer.png" alt="Screenshot of Activity Order Fixer"><strong>Activity Order Fixer</strong><p>Shuffled activity list in, correctly ordered file out.</p><span>▶ Run the demo</span></a>
+  <a class="card" href="tools/f62-project-checker.html?demo"><img src="img/f62-project-checker.png" alt="Screenshot of F62 Project Checker"><strong>F62 Project Checker</strong><p>Catches badly formed names and suggests the fix.</p><span>▶ Run the demo</span></a>
+  <a class="card" href="tools/mcs-link-namer.html?demo"><img src="img/mcs-link-namer.png" alt="Screenshot of MCS Link Namer"><strong>MCS Link Namer</strong><p>Names new model links straight from the report.</p><span>▶ Run the demo</span></a>
+  </div>
   <p>Source code: <a href="https://github.com/TamirLeven/buildots-automation-tools">buildots-automation-tools</a></p>
 
   <h2>University projects</h2>
