@@ -12,9 +12,9 @@
     "f62-project-checker.html": "Checks names against naming rules and suggests fixes.",
     "mcs-link-namer.html": "Gives unnamed model links their names from a report."
   }[page] || "";
-  bar.append(demo ? "DEMO with made-up data. " + text + " (Interface in Hebrew.) " : text + " ");
+  bar.append(demo ? "DEMO with made-up data. " + text + " " : text + " ");
   const link = document.createElement("a");
-  link.href = demo ? "../" : "?demo";
+  link.href = demo ? "../" : (location.search ? location.search + "&demo" : "?demo");
   link.textContent = demo ? "← Back to portfolio" : "▶ Try it with sample data";
   link.style.color = "#14161a";
   bar.append(link);
